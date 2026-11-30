@@ -10,7 +10,6 @@ app = FastAPI(
 
 app.include_router(pdf_router)
 
-
 @app.get("/")
 def inicio():
     return {
